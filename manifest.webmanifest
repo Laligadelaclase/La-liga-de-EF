@@ -1,0 +1,16 @@
+{
+  "name": "Liga de Educación Física",
+  "short_name": "Liga EF",
+  "description": "Liga de puntos de Educación Física para 3r, 5è y 6è",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f3d1e",
+  "theme_color": "#15803d",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
